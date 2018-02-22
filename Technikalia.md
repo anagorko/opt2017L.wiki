@@ -2,6 +2,6 @@
 
 ## Uruchamianie skryptów w Sage
 
-> #!/usr/bin/env sage
+[Standalone Python/Sage Scripts](http://doc.sagemath.org/html/en/tutorial/programming.html#standalone-python-sage-scripts)
 
-> chmod a+x (nazwa skryptu)
+(przyda się także `chmod a+x`)
