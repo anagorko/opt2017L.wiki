@@ -4,4 +4,4 @@
 
 > #!/usr/bin/env sage
 
-> chmod a+x <nazwa skryptu>
+> chmod a+x (nazwa skryptu)
